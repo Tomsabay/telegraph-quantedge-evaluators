@@ -1,0 +1,56 @@
+[
+  {
+    "intent": "ACADEMIC_SEARCH_GENERAL",
+    "source_name": "OpenAlex Works API",
+    "url": "https://api.openalex.org/works?search=apache+arrow&per-page=1",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 512
+  },
+  {
+    "intent": "ACADEMIC_SEARCH_GENERAL",
+    "source_name": "Crossref DOI API",
+    "url": "https://api.crossref.org/works/10.1016/j.engstruct.2017.08.019",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 512
+  },
+  {
+    "intent": "ACADEMIC_SEARCH_GENERAL",
+    "source_name": "arXiv Atom Query API",
+    "url": "https://export.arxiv.org/api/query?search_query=id:1706.03762&max_results=1",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 512
+  },
+  {
+    "intent": "VULNERABILITY_TRIAGE_GENERAL",
+    "source_name": "OSV.dev Vulnerability API",
+    "url": "https://api.osv.dev/v1/vulns/GHSA-jfh8-c2jp-5v3q",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 512
+  },
+  {
+    "intent": "WEATHER_FORECAST_GENERAL",
+    "source_name": "Open-Meteo Forecast API",
+    "url": "https://api.open-meteo.com/v1/forecast?latitude=47.3769&longitude=8.5417&current=temperature_2m",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 323
+  },
+  {
+    "intent": "DNS_RECORD_LOOKUP_GENERAL",
+    "source_name": "Google Public DNS DoH",
+    "url": "https://dns.google/resolve?name=arrow.apache.org&type=A",
+    "http_status": 200,
+    "auth_required": false,
+    "verified_live": true,
+    "sample_bytes": 199
+  }
+]
