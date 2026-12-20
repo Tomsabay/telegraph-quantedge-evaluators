@@ -6,10 +6,10 @@ Public reproducible repository for **QuantEdge Labs**' Evaluator Adapter submiss
 
 Both LoRA scoring adapters are trained against the exact SHA-256-verified `lytang/MiniCheck-DeBERTa-v3-Large` foundation (`ec915083f2861de46875bfafee1a9c93070d81d71a91cb22689a4adb4705b726`, rank `8`, alpha `16`, `lora-v2` ABI) using symmetric counterfactual preference pairs that pass every Telegraph `--check-data` anti-shortcut gate with **0 warnings** (`length_shortcut_acc = 0.500`, `eval_negative_leak = 0.000`, `unique_rejected_frac = 1.000`).
 
-| Family (Judgment) | Held-Out Pairwise Acc (`n=36`) | Val Loss | Neg. Memorisation | Hosted `.safetensors` | Keccak-256 | Live `adapterexec` Endpoint | On-Chain Registration Tx |
-|---|---|---|---|---|---|---|---|
-| **`CONTRACT_OBLIGATION_AUDIT`** | **100.0%** | `0.002838` | `0.0` | [CONTRACT_OBLIGATION_AUDIT.safetensors](https://stylefuse.top/telegraph/adapters/CONTRACT_OBLIGATION_AUDIT.safetensors) (`3,162,936 B`) | `0xa93a8ae6d686a067879b0de92429a83345104bb481786a7ea2246bc88b65ded2` | `https://stylefuse.top/telegraph-eval/contract` | [`0xe4b687da...bb78953c`](https://sepolia.etherscan.io/tx/0xe4b687da464f322f087cfa2a199ba62fd0c7207ba7c3345f1d1171cbbb78953c) |
-| **`TEXT_CLASSIFICATION`** | **100.0%** | `0.000004` | `0.0` | [TEXT_CLASSIFICATION.safetensors](https://stylefuse.top/telegraph/adapters/TEXT_CLASSIFICATION.safetensors) (`3,162,928 B`) | `0xf4d86dd740d36a722040398bb2e34af44d57b1b88e8a8dcc22aec51cd31590b2` | `https://stylefuse.top/telegraph-eval/textclass` | [`0x8b0a2471...410c33ec`](https://sepolia.etherscan.io/tx/0x8b0a2471098c22a0c8dece6bee6cc826c17c211c326fd991fb5b0807410c33ec) |
+| Family (Judgment) | Reg ID | Held-Out Pairwise Acc (`n=36`) | Val Loss | Neg. Memorisation | Hosted `.safetensors` | Keccak-256 | Live `adapterexec` Endpoint | On-Chain Registration Tx |
+|---|---|---|---|---|---|---|---|---|
+| **`CONTRACT_OBLIGATION_AUDIT`** | **`#1741`** | **100.0%** | `0.002838` | `0.0` | [CONTRACT_OBLIGATION_AUDIT.safetensors](https://stylefuse.top/telegraph/adapters/CONTRACT_OBLIGATION_AUDIT.safetensors) (`3,162,936 B`) | `0xa93a8ae6d686a067879b0de92429a83345104bb481786a7ea2246bc88b65ded2` | `https://stylefuse.top/telegraph-eval/contract` | [`0xe4b687da...bb78953c`](https://sepolia.etherscan.io/tx/0xe4b687da464f322f087cfa2a199ba62fd0c7207ba7c3345f1d1171cbbb78953c) |
+| **`TEXT_CLASSIFICATION`** | **`#1742`** | **100.0%** | `0.000004` | `0.0` | [TEXT_CLASSIFICATION.safetensors](https://stylefuse.top/telegraph/adapters/TEXT_CLASSIFICATION.safetensors) (`3,162,928 B`) | `0xf4d86dd740d36a722040398bb2e34af44d57b1b88e8a8dcc22aec51cd31590b2` | `https://stylefuse.top/telegraph-eval/textclass` | [`0x8b0a2471...410c33ec`](https://sepolia.etherscan.io/tx/0x8b0a2471098c22a0c8dece6bee6cc826c17c211c326fd991fb5b0807410c33ec) |
 
 ### Anti-Shortcut Dataset Gate Verification (`--check-data`)
 
