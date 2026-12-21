@@ -1,0 +1,158 @@
+{
+  "FINANCIAL_DATA": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 5.8359,
+      "min_margin": 1.0661
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 10.0761,
+      "min_margin": 3.1165
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 9.9345,
+      "min_margin": 3.5427
+    }
+  },
+  "VULNERABILITY_TRIAGE": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 7.7071,
+      "min_margin": 0.791
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 11.5189,
+      "min_margin": 4.9295
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 9.9063,
+      "min_margin": 1.1775
+    }
+  },
+  "CODE_PATCH_VERIFY": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 3.7471,
+      "min_margin": 0.5081
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 6.9157,
+      "min_margin": 1.7339
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 9.1717,
+      "min_margin": 3.1345
+    }
+  },
+  "SECURITY_REVIEW": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 8.6902,
+      "min_margin": 1.5894
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 10.4691,
+      "min_margin": 4.5005
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 10.2456,
+      "min_margin": 4.6722
+    }
+  },
+  "ACADEMIC_SEARCH": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 5.4183,
+      "min_margin": 0.5389
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 6.4717,
+      "min_margin": 0.7109
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 8.4748,
+      "min_margin": 1.3041
+    }
+  },
+  "TEXT_CLASSIFICATION": {
+    "foundation": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 7.2985,
+      "min_margin": 1.5944
+    },
+    "v2": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 12.0879,
+      "min_margin": 10.0178
+    },
+    "v3": {
+      "n": 10,
+      "wins": 10,
+      "ties": 0,
+      "acc": 1.0,
+      "mean_margin": 11.1258,
+      "min_margin": 6.5266
+    }
+  }
+}
