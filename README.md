@@ -13,11 +13,11 @@ During our internal pre-submission red-team audit, we detected that several v2 t
 | Intent Family | On-Chain Reg ID / Sepolia Tx | Raw MiniCheck Foundation OOD (`n=10`) | Old `LoRA-v2` OOD (`n=10`) | **Natural-Prose `LoRA-v3` OOD (`n=10`)** | Margin Lift vs. Foundation | Hosted v3 `.safetensors` (`HTTPS 200 OK`) |
 |---|---|---:|---:|---:|---:|---|
 | **`CODE_PATCH_VERIFY`** | **`#1812`** (`0xd0cb...8355`) | `100.0%` (`m=+3.75`) | `100.0%` (`m=+6.92`) | **`100.0%` (`m=+9.17`)** | **`+2.45×` (`+32.5%` vs v2)** | [CODE_PATCH_VERIFY_v3.safetensors](https://stylefuse.top/telegraph/adapters/CODE_PATCH_VERIFY_v3.safetensors) |
-| **`ACADEMIC_SEARCH`** | Confirmed (`0x1572...25e2`) | `100.0%` (`m=+5.42`) | `100.0%` (`m=+6.47`) | **`100.0%` (`m=+8.47`)** | **`+1.56×` (`+30.9%` vs v2)** | [ACADEMIC_SEARCH_v3.safetensors](https://stylefuse.top/telegraph/adapters/ACADEMIC_SEARCH_v3.safetensors) |
+| **`ACADEMIC_SEARCH`** | **`#1813`** (`0x1572...25e2`) | `100.0%` (`m=+5.42`) | `100.0%` (`m=+6.47`) | **`100.0%` (`m=+8.47`)** | **`+1.56×` (`+30.9%` vs v2)** | [ACADEMIC_SEARCH_v3.safetensors](https://stylefuse.top/telegraph/adapters/ACADEMIC_SEARCH_v3.safetensors) |
 | **`FINANCIAL_DATA`** *(open)* | **`#1810`** (`0x7aed...54a1`) | `100.0%` (`m=+5.84`) | `100.0%` (`m=+10.08`) | **`100.0%` (`m=+9.93`)** | **`+1.70×`** (`val_loss=0.0874`) | [FINANCIAL_DATA_v3.safetensors](https://stylefuse.top/telegraph/adapters/FINANCIAL_DATA_v3.safetensors) |
 | **`TEXT_CLASSIFICATION`** *(open)* | **`#1811`** (`0x91dc...82bc`) | `100.0%` (`m=+7.30`) | `100.0%` (`m=+12.09`) | **`100.0%` (`m=+11.13`)** | **`+1.52×`** | [TEXT_CLASSIFICATION_v3.safetensors](https://stylefuse.top/telegraph/adapters/TEXT_CLASSIFICATION_v3.safetensors) |
-| **`VULNERABILITY_TRIAGE`** | Confirmed (`0x32b8...f5f8`) | `100.0%` (`m=+7.71`) | `100.0%` (`m=+11.52`) | **`100.0%` (`m=+9.91`)** | **`+1.29×`** (`val_loss=0.0168`) | [VULNERABILITY_TRIAGE_v3.safetensors](https://stylefuse.top/telegraph/adapters/VULNERABILITY_TRIAGE_v3.safetensors) |
-| **`SECURITY_REVIEW`** | Confirmed (`0x7902...0cfb`) | `100.0%` (`m=+8.69`) | `100.0%` (`m=+10.47`) | **`100.0%` (`m=+10.25`)** | **`+1.18×`** (`val_loss=0.0014`) | [SECURITY_REVIEW_v3.safetensors](https://stylefuse.top/telegraph/adapters/SECURITY_REVIEW_v3.safetensors) |
+| **`VULNERABILITY_TRIAGE`** | **`#1814`** (`0x32b8...f5f8`) | `100.0%` (`m=+7.71`) | `100.0%` (`m=+11.52`) | **`100.0%` (`m=+9.91`)** | **`+1.29×`** (`val_loss=0.0168`) | [VULNERABILITY_TRIAGE_v3.safetensors](https://stylefuse.top/telegraph/adapters/VULNERABILITY_TRIAGE_v3.safetensors) |
+| **`SECURITY_REVIEW`** | **`#1815`** (`0x7902...0cfb`) | `100.0%` (`m=+8.69`) | `100.0%` (`m=+10.47`) | **`100.0%` (`m=+10.25`)** | **`+1.18×`** (`val_loss=0.0014`) | [SECURITY_REVIEW_v3.safetensors](https://stylefuse.top/telegraph/adapters/SECURITY_REVIEW_v3.safetensors) |
 
 ### B. Full 11 Canonical Family Coverage (`#1741, #1742, #1771–#1779`)
 
